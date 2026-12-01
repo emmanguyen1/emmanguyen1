@@ -1,5 +1,19 @@
 {
-  "totals": { "pet": 0, "feed": 0, "play": 0 },
-  "last": null,
-  "recent": []
+  "totals": {
+    "pet": 1,
+    "feed": 0,
+    "play": 0
+  },
+  "last": {
+    "user": "emmanguyen1",
+    "action": "pet",
+    "at": "2026-12-01T16:26:49.147Z"
+  },
+  "recent": [
+    {
+      "user": "emmanguyen1",
+      "action": "pet",
+      "at": "2026-12-01T16:26:49.147Z"
+    }
+  ]
 }
