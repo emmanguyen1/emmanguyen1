@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 56" width="184" height="56" shape-rendering="crispEdges" role="img" aria-labelledby="t d"><title id="t">Pet Luna</title><desc id="d">Pet Luna button</desc><style>:root{--panel:#fff4e3;--border:#4a3228;--shade:#f0dcc0;--ink:#4a3228;--muted:#8a6a58;--accent:#c9694a;--accent2:#e8a33d;--track:#f0dcc0;--tile:#ffe9cf;--bubble:#fffaf2;--chip:#fff4e3;--barXp:#e8a33d;--barEvo:#c9694a;--barHunger:#d9647a;--btn:#fff4e3;}@media (prefers-color-scheme:dark){:root{--panel:#2b211c;--border:#8a6a58;--shade:#231a16;--ink:#f6e6d2;--muted:#c8a98f;--accent:#f08a5d;--accent2:#f2b84b;--track:#45342a;--tile:#382a22;--bubble:#3a2c25;--chip:#2b211c;--barXp:#f2b84b;--barEvo:#f08a5d;--barHunger:#ef7f98;--btn:#2b211c;}}.tx{fill:var(--ink)}.txm{fill:var(--muted)}.txa{fill:var(--accent)}.txd{fill:#2a1d16}.txl{fill:#fff6ea}@media (prefers-reduced-motion:reduce){*{animation:none!important}.heartz,.zz{opacity:1!important}}
+@keyframes cbob{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(-1px)}}
+@keyframes chop{0%{transform:translateY(0)}20%{transform:translateY(-2px)}40%{transform:translateY(-3px)}60%{transform:translateY(-2px)}80%{transform:translateY(0)}100%{transform:translateY(0)}}
+@keyframes cbreath{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(.5px)}}
+@keyframes cwag{0%,44%{transform:translateX(0)}45%,89%{transform:translateX(1px)}90%,100%{transform:translateX(0)}}
+@keyframes cflap{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(-1px)}}
+@keyframes cblink{0%,91%,100%{transform:scaleY(1)}92%,95%{transform:scaleY(.05)}}
+@keyframes cglowk{0%,49%{opacity:1}50%,100%{opacity:.45}}
+@keyframes cegg{0%{transform:translateX(0)}25%{transform:translateX(-1px)}50%{transform:translateX(0)}75%{transform:translateX(1px)}100%{transform:translateX(0)}}
+@keyframes zzzk{0%{opacity:0;transform:translate(0,0)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translate(16px,-32px)}}
+@keyframes twk{0%,49%{opacity:1}50%,100%{opacity:.3}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(48px)}}
+@keyframes fallk{from{transform:translate(0,-24px)}to{transform:translate(var(--dx),380px)}}
+@keyframes risek{from{transform:translate(0,380px)}to{transform:translate(var(--dx),-24px)}}
+@keyframes growk{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes typek{from{clip-path:inset(-4px 100% -4px 0)}to{clip-path:inset(-4px -2px -4px 0)}}
+@keyframes heartk{0%{opacity:0;transform:translateY(8px)}15%{opacity:1}100%{opacity:0;transform:translateY(-48px)}}
+@keyframes bobpk{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(-6px)}}
+@keyframes hoppk{0%,100%{transform:translateY(0)}25%{transform:translateY(-20px)}50%{transform:translateY(-30px)}75%{transform:translateY(-16px)}}
+@keyframes blinkk{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes popk{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+.cbob{animation:cbob 1.6s steps(1) infinite}
+.chop{animation:chop .9s steps(1) infinite}
+.cbreath{animation:cbreath 2.8s steps(1) infinite}
+.cwag{animation:cwag 2.4s steps(1) infinite}
+.cflap{animation:cflap 1.2s steps(1) infinite}
+.cblink{transform-box:fill-box;transform-origin:50% 50%;animation:cblink 4.8s steps(1) infinite}
+.cglow{animation:cglowk 1.6s steps(1) infinite}
+.cegg{animation:cegg 1.6s steps(1) infinite}
+.zz{opacity:0;animation:zzzk 3.2s steps(8) infinite}
+.twk{animation:twk 1.8s steps(1) infinite}
+.cloud{animation:drift 30s steps(12) infinite alternate}
+.fallp{animation:fallk linear infinite;animation-timing-function:steps(48)}
+.risep{animation:risek linear infinite;animation-timing-function:steps(48)}
+.fillbar{transform-box:fill-box;transform-origin:0% 50%;animation:growk 1.2s steps(16) both}
+.blk{animation:blinkk 1s steps(1) infinite}
+.heartz{opacity:0;animation:heartk 3s steps(10) infinite}
+.bobp{animation:bobpk 1.2s steps(1) infinite}
+.hopp{animation:hoppk 1s steps(1) infinite}
+</style><defs><path id="g4c" d="M0 0h1v1h-1zM0 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h5v1h-5z"/><path id="g50" d="M0 0h4v1h-4zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h4v1h-4zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h1v1h-1z"/><path id="g61" d="M1 2h3v1h-3zM4 3h1v1h-1zM1 4h4v1h-4zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h4v1h-4z"/><path id="g65" d="M1 2h3v1h-3zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h5v1h-5zM0 5h1v1h-1zM1 6h3v1h-3z"/><path id="g6e" d="M0 2h4v1h-4zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1z"/><path id="g74" d="M1 1h1v1h-1zM0 2h4v1h-4zM1 3h1v1h-1zM1 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM2 6h2v1h-2z"/><path id="g75" d="M0 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM3 5h2v1h-2zM1 6h2v1h-2zM4 6h1v1h-1z"/></defs><path d="M4 0h176v4h4v48h-4v4h-176v-4h-4v-48h4z" fill="var(--border)"/><path d="M8 4h168v4h4v40h-4v4h-168v-4h-4v-40h4z" fill="var(--btn)"/><rect x="8" y="48" width="168" height="4" fill="var(--shade)"/><rect x="14" y="14" width="28" height="28" fill="var(--tile)"/><rect x="14" y="14" width="28" height="28" fill="none" stroke="var(--border)" stroke-width="2"/><g transform="translate(17.5 19) scale(3)"><path fill="#e0556b" d="M1 0h2v1h-2zM4 0h2v1h-2zM0 1h1v1h-1zM2 1h5v1h-5zM0 2h7v1h-7zM1 3h5v1h-5zM2 4h3v1h-3zM3 5h1v1h-1z"/><path fill="#f9a3b3" d="M1 1h1v1h-1z"/></g><g class="tx" transform="translate(54 19) scale(2)"><use href="#g50" x="0"/><use href="#g65" x="6"/><use href="#g74" x="12"/><use href="#g4c" x="24"/><use href="#g75" x="30"/><use href="#g6e" x="36"/><use href="#g61" x="42"/></g></svg>
