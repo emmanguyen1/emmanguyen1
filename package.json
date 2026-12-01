@@ -1,0 +1,11 @@
+{
+  "name": "emmanguyen1-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Luna, a tiny pet bot that lives in my GitHub profile README and is fed by my real GitHub activity.",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "preview": "node scripts/generate.js --mock"
+  },
+  "engines": { "node": ">=20" }
+}
