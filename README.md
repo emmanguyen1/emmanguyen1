@@ -6,7 +6,7 @@
 
 <img src="assets/header.svg" alt="Emma Nguyen. CS student at USF  |  data science, AI/ML, design." width="800">
 
-<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (contributed today). It is daytime in winter. A visitor, emmanguyen1, just petted Luna. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
+<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (contributed today). It is daytime in winter. A visitor, linhn177, just gave a treat to Luna. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
 
 </div>
 
@@ -16,7 +16,7 @@
 <a href="https://github.com/emmanguyen1/emmanguyen1/issues/new?title=luna%3Afeed&body=Just%20press%20%22Submit%20new%20issue%22%20and%20Luna%20will%20react%20in%20a%20minute%20or%20two.%20You%20do%20not%20need%20to%20write%20anything."><img src="assets/btn-feed.svg" alt="Give a treat: opens a new issue that Luna reacts to" height="52"></a>
 <a href="https://github.com/emmanguyen1/emmanguyen1/issues/new?title=luna%3Aplay&body=Just%20press%20%22Submit%20new%20issue%22%20and%20Luna%20will%20react%20in%20a%20minute%20or%20two.%20You%20do%20not%20need%20to%20write%20anything."><img src="assets/btn-play.svg" alt="Play with yarn: opens a new issue that Luna reacts to" height="52"></a>
 
-<img src="assets/love.svg" alt="Visitor love: 1 pet, 0 treats, 0 play sessions. @emmanguyen1 petted Luna just now." width="800">
+<img src="assets/love.svg" alt="Visitor love: 1 pet, 1 treat, 0 play sessions. @linhn177 gave a treat to Luna just now." width="800">
 
 <sub>Click a button, then press <b>Submit new issue</b>. A GitHub Action reads it, Luna reacts within a minute or two, and the issue closes itself. You need a free GitHub account, and each visitor can play once every 10 minutes.</sub>
 
@@ -26,7 +26,7 @@
 
 ### Luna's stats
 
-<img src="assets/stats.svg" alt="Stats. Level 6, 6 of 20 XP. Evolution: Hatchling, 94 contributions to Junior Bot. Hunger: Fed today. Mood: Happy. Streak: 1 day. Pull requests merged this year: 0. Stars: 0." width="800">
+<img src="assets/stats.svg" alt="Stats. Level 6, 10 of 20 XP. Evolution: Hatchling, 90 contributions to Junior Bot. Hunger: Fed today. Mood: Happy. Streak: 1 day. Pull requests merged this year: 0. Stars: 0." width="800">
 
 ### Inventory
 
@@ -40,9 +40,9 @@
 
 ### Quest log
 
-<img src="assets/quests.svg" alt="Quest log: watt2do, In progress; workBee, In progress; Shaadiest, Resting; tpa-ascend-search, In progress." width="800">
+<img src="assets/quests.svg" alt="Quest log: workBee, In progress; watt2do, In progress; Shaadiest, Resting; tpa-ascend-search, In progress." width="800">
 
-Open a quest: [watt2do](https://github.com/emmanguyen1/watt2do) | [workBee](https://github.com/emmanguyen1/workBee) | [Shaadiest](https://github.com/AlexanderGiannak/Shaadiest) | [tpa-ascend-search](https://github.com/aineshkumar7official/tpa-ascend-search)
+Open a quest: [workBee](https://github.com/emmanguyen1/workBee) | [watt2do](https://github.com/emmanguyen1/watt2do) | [Shaadiest](https://github.com/AlexanderGiannak/Shaadiest) | [tpa-ascend-search](https://github.com/aineshkumar7official/tpa-ascend-search)
 
 <details>
 <summary>What does everything about Luna mean?</summary>
