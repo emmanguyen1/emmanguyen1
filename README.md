@@ -6,7 +6,7 @@
 
 <img src="assets/header.svg" alt="Emma Nguyen. CS student at USF  |  data science, AI/ML, design." width="800">
 
-<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (last contribution 1 day ago). It is night in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
+<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (last contribution 1 day ago). It is daytime in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
 
 </div>
 
@@ -16,7 +16,7 @@
 <a href="https://github.com/emmanguyen1/emmanguyen1/issues/new?title=luna%3Afeed&body=Just%20press%20%22Submit%20new%20issue%22%20and%20Luna%20will%20react%20in%20a%20minute%20or%20two.%20You%20do%20not%20need%20to%20write%20anything."><img src="assets/btn-feed.svg" alt="Give a treat: opens a new issue that Luna reacts to" height="52"></a>
 <a href="https://github.com/emmanguyen1/emmanguyen1/issues/new?title=luna%3Aplay&body=Just%20press%20%22Submit%20new%20issue%22%20and%20Luna%20will%20react%20in%20a%20minute%20or%20two.%20You%20do%20not%20need%20to%20write%20anything."><img src="assets/btn-play.svg" alt="Play with yarn: opens a new issue that Luna reacts to" height="52"></a>
 
-<img src="assets/love.svg" alt="Visitor love: 1 pet, 1 treat, 0 play sessions. @linhn177 gave a treat to Luna 6 days ago." width="800">
+<img src="assets/love.svg" alt="Visitor love: 1 pet, 1 treat, 0 play sessions. @linhn177 gave a treat to Luna 7 days ago." width="800">
 
 <sub>Click a button, then press <b>Submit new issue</b>. A GitHub Action reads it, Luna reacts within a minute or two, and the issue closes itself. You need a free GitHub account, and each visitor can play once every 10 minutes.</sub>
 
