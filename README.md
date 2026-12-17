@@ -6,7 +6,7 @@
 
 <img src="assets/header.svg" alt="Emma Nguyen. CS student at USF  |  data science, AI/ML, design." width="800">
 
-<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels chill (last contribution 5 days ago). It is daytime in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
+<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (contributed today). It is daytime in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
 
 </div>
 
@@ -26,7 +26,7 @@
 
 ### Luna's stats
 
-<img src="assets/stats.svg" alt="Stats. Level 10, 2 of 20 XP. Evolution: Hatchling, 18 contributions to Junior Bot. Hunger: 5 days since last meal. Mood: Chill. Streak: 0 days. Pull requests merged this year: 0. Stars: 0." width="800">
+<img src="assets/stats.svg" alt="Stats. Level 10, 3 of 20 XP. Evolution: Hatchling, 17 contributions to Junior Bot. Hunger: Fed today. Mood: Happy. Streak: 1 day. Pull requests merged this year: 0. Stars: 0." width="800">
 
 ### Inventory
 
