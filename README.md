@@ -6,7 +6,7 @@
 
 <img src="assets/header.svg" alt="Emma Nguyen. CS student at USF  |  data science, AI/ML, design." width="800">
 
-<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (last contribution 1 day ago). It is night in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
+<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels happy (last contribution 1 day ago). It is daytime in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
 
 </div>
 
