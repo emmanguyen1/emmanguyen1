@@ -6,7 +6,7 @@
 
 <img src="assets/header.svg" alt="Emma Nguyen. CS student at USF  |  data science, AI/ML, design." width="800">
 
-<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels asleep (last contribution 10 days ago). It is daytime in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
+<img src="assets/pet.svg" alt="Luna, a tortoiseshell pet cat bot at the Hatchling stage, feels asleep (last contribution 10 days ago). It is night in winter. A speech bubble introduces Emma Nguyen. Drawn as pixel art." width="800">
 
 </div>
 
@@ -40,7 +40,7 @@
 
 ### Quest log
 
-<img src="assets/quests.svg" alt="Quest log: workBee, In progress; watt2do, In progress; Shaadiest, Resting; tpa-ascend-search, In progress." width="800">
+<img src="assets/quests.svg" alt="Quest log: workBee, In progress; watt2do, Resting; Shaadiest, Resting; tpa-ascend-search, In progress." width="800">
 
 Open a quest: [workBee](https://github.com/emmanguyen1/workBee) | [watt2do](https://github.com/emmanguyen1/watt2do) | [Shaadiest](https://github.com/AlexanderGiannak/Shaadiest) | [tpa-ascend-search](https://github.com/aineshkumar7official/tpa-ascend-search)
 
